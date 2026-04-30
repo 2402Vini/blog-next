@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "primeiro-post",
+    "title": "Meu Primeiro Post",
+    "description": "Este é o primeiro artigo do blog",
+    "author": "Vinicius",
+    "date": "2026-04-30",
+    "content": "Como primeiro artigo do blog, estou muito animado para compartilhar minhas ideias e experiências com vocês. Este post é apenas o começo de uma jornada incrível de aprendizado e crescimento. Fiquem ligados para mais conteúdos interessantes!"
+  },
+  {
+    "slug": "segundo-post",
+    "title": "Aprendendo Next.js",
+    "description": "Next.js é incrível para SSR e SEO",
+    "author": "Vinicius",
+    "date": "2026-04-30",
+    "content": "Já aqui no nosso segundo artigo, vamos falar sobre Next.js. Esta poderosa estrutura de React é perfeita para criar aplicações web rápidas e otimizadas para SEO. Com recursos como Server-Side Rendering (SSR) e Static Site Generation (SSG), Next.js oferece uma experiência de desenvolvimento incrível. Estou ansioso para compartilhar minhas descobertas e dicas sobre como aproveitar ao máximo essa tecnologia!"
+  }
+]
